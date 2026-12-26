@@ -193,6 +193,21 @@ header { display:grid; grid-template-columns: minmax(105px, 154px) minmax(0,1fr)
   .quick-links a::before { display:none; }
   .retro-sprites { opacity:.65; }
 }
+
+/* Classic WordArt lettering, kept as selectable Hebrew text. */
+.retro-stage h1 {
+  background: linear-gradient(#fff99a 12%, #ffdd36 30%, #ff814e 46%, #ff77dc 62%, #ada2ff 76%, #84f6ff 96%) text;
+  color: transparent;
+  -webkit-text-stroke: 1px #211042;
+  text-shadow: none;
+  filter: drop-shadow(2px 2px 0 #140822) drop-shadow(3px 3px 0 #7543c5);
+  transform: skew(-5deg) rotate(-2deg);
+  transform-origin: right center;
+}
+.retro-stage .subtitle { color:#ddff73; margin-top:10px; }
+@media (forced-colors: active) {
+  .retro-stage h1 { color: CanvasText; background: Canvas; -webkit-text-stroke: 0; filter: none; }
+}
 </style>
 </head>
 <body>
